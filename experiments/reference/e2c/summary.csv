@@ -1,0 +1,5 @@
+config,method,datasets,familywise_error,reject_entry0,reject_entry1,reject_entry2,reject_entry3
+1,conditional_sampler_rank,2000,0.0455,1.0,0.022,0.9975,0.0245
+1,cpi_sampler_holdout_z,2000,0.038,0.9995,0.0165,0.998,0.0225
+1,loco_holdout_z,2000,0.0385,0.944,0.0145,0.875,0.026
+1,marginal_perm_rank,2000,0.052,1.0,0.0245,0.9975,0.0285

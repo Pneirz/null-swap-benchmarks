@@ -1,0 +1,7 @@
+config,scenario,n,method,datasets,fwer,power_entry0,power_entry2,null_all_ties_rate,entry0_all_ties_rate
+0,global_null,256,hrt_conservative,2000,0.0275,0.008,0.0105,0.5345,0.533
+0,global_null,256,hrt_randomized,2000,0.0555,0.0145,0.0185,0.5345,0.533
+0,global_null,256,refit_rank,2000,0.046,0.012,0.0125,0.0,0.0
+1,noisy_copy,256,hrt_conservative,2000,0.018,0.9725,0.8745,0.5705,0.0005
+1,noisy_copy,256,hrt_randomized,2000,0.042,0.9725,0.875,0.5705,0.0005
+1,noisy_copy,256,refit_rank,2000,0.048,0.9885,0.9695,0.0,0.0

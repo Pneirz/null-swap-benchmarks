@@ -1,0 +1,6 @@
+scenario,n,learned_xor_contrast,nonconverged_fits
+exact_input_copy,512,0.31493460266369216,0
+exact_response_copy,512,0.921553312491403,0
+global_null,512,-0.0003977604498107303,0
+noisy_copy,512,0.3183223760406946,0
+noisy_copy,1024,0.35629812315920767,0

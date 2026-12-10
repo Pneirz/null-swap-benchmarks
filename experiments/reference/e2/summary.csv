@@ -1,0 +1,9 @@
+config,method,datasets,familywise_error,reject_entry0,reject_entry1,reject_entry2,reject_entry3
+0,conditional_sampler_rank,2000,0.045,0.012,0.012,0.014,0.013
+0,cpi_sampler_holdout_z,2000,0.0445,0.012,0.015,0.013,0.0125
+0,loco_holdout_z,2000,0.037,0.008,0.013,0.0095,0.0125
+0,marginal_perm_rank,2000,0.037,0.0125,0.009,0.0095,0.012
+1,conditional_sampler_rank,2000,0.05,1.0,0.032,0.9955,0.0205
+1,cpi_sampler_holdout_z,2000,0.0465,1.0,0.0245,0.999,0.0245
+1,loco_holdout_z,2000,0.0395,0.9365,0.0265,0.8665,0.015
+1,marginal_perm_rank,2000,0.0395,0.9995,0.022,0.9945,0.0195

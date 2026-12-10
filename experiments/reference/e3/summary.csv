@@ -1,0 +1,7 @@
+config,method,datasets,familywise_error_nulls,reject_entry0,reject_entry1,reject_entry2,reject_entry3,choice_entry0
+0,conditional_selected_rank,400,0.0525,0.0075,0.015,0.0125,0.02,"{""pairs_l1"": 0.588, ""forest100"": 0.41, ""boost"": 0.002}"
+0,cpi_selected_holdout_z,400,0.035,0.005,0.01,0.0075,0.0175,"{""pairs_l1"": 0.588, ""forest100"": 0.41, ""boost"": 0.002}"
+1,conditional_selected_rank,400,0.0525,0.9375,0.02,0.945,0.0325,"{""pairs_l1"": 0.938, ""forest100"": 0.062}"
+1,cpi_selected_holdout_z,400,0.0425,0.95,0.02,0.935,0.0225,"{""pairs_l1"": 0.938, ""forest100"": 0.062}"
+2,conditional_selected_rank,400,0.05,0.9975,0.03,0.985,0.0225,"{""forest100"": 0.772, ""boost"": 0.198, ""pairs_l1"": 0.03}"
+2,cpi_selected_holdout_z,400,0.07,0.99,0.0425,0.975,0.0275,"{""forest100"": 0.772, ""boost"": 0.198, ""pairs_l1"": 0.03}"

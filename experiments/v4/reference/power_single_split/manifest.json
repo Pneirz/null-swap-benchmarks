@@ -1,0 +1,8 @@
+{
+  "seed_root": 202612101,
+  "replicates": 4000,
+  "smoke": false,
+  "seconds": 60.57340060000206,
+  "max_abs_mc_vs_quad_diff": 0.0015290983487320498,
+  "script_sha256": "c810feda3acc93f0c3994fdcff77fd50519bb0fabcd6406860ea0891b35f9879"
+}

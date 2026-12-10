@@ -1,0 +1,5 @@
+n,test_rows,method,datasets,error_count,familywise_error
+64,32,cpi_oracle_holdout_z,2000,122,0.061
+64,32,rank_exact,2000,97,0.0485
+128,64,cpi_oracle_holdout_z,2000,113,0.0565
+128,64,rank_exact,2000,89,0.0445
